@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oyebimpe Michael | CYBER CODER</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Background 3D Particle Canvas -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">oyebimpe<span class="neon-pink">michael</span></div>
+      
+      <!-- Mobile Menu Toggle Button -->
+      <button class="nav-toggle" id="navToggle" aria-label="toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-item active" data-target="home">Home</a></li>
+        <li><a href="#about" class="nav-item" data-target="about">About</a></li>
+        <li><a href="#contact" class="nav-item" data-target="contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <!-- Section 1: Home (Default Active) -->
+    <section id="home" class="page-section active">
+      <div class="hero-container">
+        <div class="profile-frame">
+          <img src="profile.jpg" alt="Oyebimpe Michael" class="profile-img">
+          <div class="glow-ring"></div>
+        </div>
+        <div class="hero-text">
+          <div class="name-wrapper">
+            <h1 id="animated-name" class="animated-name"></h1>
+          </div>
+          <p class="subtitle">Founder & Lead Developer of CYBERCASTCOMPANY</p>
+          <div class="autograph-card">
+            <p class="autograph-text">
+              "Driven by a passion for modern software engineering, web application architecture, and AI-driven media systems. I transform complex ideas into high-performance digital platforms."
+            </p>
+            <span class="autograph-sig">— Oyebimpe Michael</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: About (Hidden until clicked) -->
+    <section id="about" class="page-section">
+      <div class="glass-card">
+        <h2 class="section-title">About <span class="neon-cyan">Me</span></h2>
+        <p class="bio-lead">
+          I am a dedicated Full-Stack Web Developer specializing in clean UI designs, performant backend logic, and complete software deployment.
+        </p>
+        
+        <div class="grid-2col">
+          <div class="info-box">
+            <h3>Company</h3>
+            <p>Founder of <strong>CYBERCASTCOMPANY</strong>, developing scalable digital ecosystems and modern web solutions.</p>
+            <a href="https://cybercast-aura.lovable.app" target="_blank" rel="noopener" class="neon-btn">Visit CyberCast Site &rarr;</a>
+          </div>
+          
+          <div class="info-box">
+            <h3>Freelance Marketplace</h3>
+            <p>Offering freelance web engineering and customized developer services under the alias <strong>CYBER CODER</strong> on Fiverr.</p>
+            <span class="badge">Available for Hire</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Contact (Hidden until clicked) -->
+    <section id="contact" class="page-section">
+      <div class="glass-card">
+        <h2 class="section-title">Get In <span class="neon-pink">Touch</span></h2>
+        <p class="section-desc">Reach out directly for freelance contracts, software inquiries, or corporate partnerships.</p>
+        
+        <div class="contact-grid">
+          <!-- Phone Card -->
+          <a href="tel:+2347068938827" class="contact-card">
+            <div class="icon-wrapper">
+              <svg viewBox="0 0 24 24" class="icon"><path fill="currentColor" d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            </div>
+            <div>
+              <h4>Phone Number</h4>
+              <p>+234 706 893 8827</p>
+            </div>
+          </a>
+
+          <!-- Personal Email Card -->
+          <a href="mailto:mickeyoyebimpe@gmail.com" class="contact-card">
+            <div class="icon-wrapper">
+              <svg viewBox="0 0 24 24" class="icon"><path fill="currentColor" d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </div>
+            <div>
+              <h4>Personal Email</h4>
+              <p>mickeyoyebimpe@gmail.com</p>
+            </div>
+          </a>
+
+          <!-- Work Email Card -->
+          <a href="mailto:cybercastcompany@company.com" class="contact-card">
+            <div class="icon-wrapper">
+              <svg viewBox="0 0 24 24" class="icon"><path fill="currentColor" d="M20 6h-4V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-6 0h-4V4h4v2z"/></svg>
+            </div>
+            <div>
+              <h4>Work / Company Email</h4>
+              <p>cybercastcompany@company.com</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Oyebimpe Michael (CYBER CODER). Designed for CyberCast Company.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
